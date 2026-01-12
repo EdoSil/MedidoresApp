@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Meters App</string>
+
+    <string name="title_registro">Measurement Registration</string>
+    <string name="title_historial">Measurement History</string>
+
+    <string name="label_medidor">Meter</string>
+    <string name="label_fecha">Date</string>
+    <string name="label_tipo_medidor">Meter type:</string>
+
+    <string name="btn_registrar">Register measurement</string>
+
+</resources>
